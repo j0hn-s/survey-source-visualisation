@@ -19,3 +19,19 @@ figures/.gitkeep
 
 # OS
 .DS_Store
+
+# refcheck - throwaway reference-list QA utility (do not push)
+refcheck/
+refcheck_report*.csv
+references_corrected.txt
+
+# Local pre-update snapshot (9 Jun 2026): its reference_list.txt is already
+# in history (bc28aee); sources.csv.bak and figures.bak are derived output.
+.backup_pre_update/
+
+# LaTeX build intermediates (regenerate with `make pdf` in paper/)
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.out
+paper/*.cut

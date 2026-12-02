@@ -1,52 +1,55 @@
 {
-  "n_sources": 284,
-  "n_nodes": 284,
-  "n_edges_total": 4126,
+  "n_sources": 287,
+  "n_nodes": 287,
+  "n_edges_total": 4218,
   "edges_by_type": {
-    "family": 2692,
-    "semantic": 1434
+    "family": 2770,
+    "semantic": 1448
   },
   "text_coverage": {
     "n_acquired": 249,
-    "n_fallback": 35,
-    "pct_acquired": 87.7
+    "n_fallback": 38,
+    "pct_acquired": 86.8
   },
-  "n_clusters": 7,
-  "modularity": 0.6222,
+  "n_clusters": 8,
+  "modularity": 0.6365,
   "cluster_sizes": {
-    "C1": 58,
+    "C1": 56,
     "C2": 53,
-    "C3": 45,
-    "C4": 44,
-    "C5": 28,
-    "C6": 26,
-    "C7": 24
+    "C3": 52,
+    "C4": 36,
+    "C5": 33,
+    "C6": 30,
+    "C7": 18,
+    "C8": 4
   },
-  "n_other": 6,
+  "n_other": 5,
   "cluster_labels": {
-    "C1": "clients, fl, llms",
-    "C2": "zk, zero knowledge, protocols",
-    "C3": "pets, privacy enhancing technologies, dp",
-    "C4": "encryption, fhe, cloud",
-    "C5": "synthetic data, ieee, epfl",
-    "C6": "anonymity, record linkage, nist",
-    "C7": "cookies, ons, safes"
+    "C1": "fl, clients, llm",
+    "C2": "pets, dp, privacy enhancing technologies",
+    "C3": "zk, protocols, zero knowledge",
+    "C4": "census, anonymity, enclaves",
+    "C5": "fhe, homomorphic encryption, heir",
+    "C6": "synthetic data, ieee, search",
+    "C7": "cookies, safes, health data research",
+    "C8": "md, tab window reload, refresh session"
   },
   "type_distribution": {
     "academic_paper": 137,
-    "preprint": 43,
-    "regulatory_guidance": 28,
+    "preprint": 44,
+    "regulatory_guidance": 29,
     "online_resource": 21,
     "technical_whitepaper": 19,
     "industry_blog": 15,
     "survey_review": 13,
     "standards_specification": 4,
-    "software_repository": 4
+    "software_repository": 4,
+    "(none)": 1
   },
   "year_min": 1986,
   "year_max": 2026,
   "n_year_missing": 17,
-  "tfidf_features": 3990,
+  "tfidf_features": 4034,
   "params": {
     "tfidf_min_df": 2,
     "tfidf_max_df": 0.9,
