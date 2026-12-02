@@ -29,9 +29,6 @@ references_corrected.txt
 # in history (bc28aee); sources.csv.bak and figures.bak are derived output.
 .backup_pre_update/
 
-# LaTeX build intermediates (regenerate with `make pdf` in paper/)
-paper/*.aux
-paper/*.log
-paper/*.blg
-paper/*.out
-paper/*.cut
+# ACM CSUR manuscript (sources, references.bib, gen_bib.py, PDFs) — local-only;
+# this repo is public. Carry it between machines separately.
+paper/

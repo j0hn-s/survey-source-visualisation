@@ -4,6 +4,13 @@ Working notes for the next run of the figures. Written 2 Dec 2026, from the
 state of this repo as committed alongside this file. Delete this file once the
 re-run is done.
 
+> **`paper/` is not in this repo.** It's local-only (`.gitignore`), because the
+> repo is public. Everything in the first half of this file works from a fresh
+> clone: the full `.bib` diff is reproduced below. The **paper-side** steps at
+> the end (`gen_bib.py`, `references.bib`, the `.tex` sources) need `paper/`
+> copied over from the original machine some other way, e.g. a private repo
+> or cloud drive.
+
 ## Where things stand
 
 - The pipeline was **last run on 23 June 2026** against `reference_list.txt`
